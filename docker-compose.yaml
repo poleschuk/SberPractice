@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  db:
+    image: postgres:15
+    container_name: postgres_sber
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: 753753
+      POSTGRES_DB: books_database
+    ports:
+      - "5432:5432"
+    volumes:
+      - "C:\\Engineering\\study\\Sber\\BookStore\\initTables.sql:/docker-entrypoint-initdb.d/initTables.sql:ro"
+      - "C:\\Engineering\\study\\Sber\\BookStore\\start_data.sql:/docker-entrypoint-initdb.d/start_data.sql:ro"
+      - db_data:/var/lib/postgresql/data
+
+volumes:
+  db_data:

@@ -1,0 +1,27 @@
+CREATE TABLE books(
+    id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    name VARCHAR(180) NOT NULL,
+    author VARCHAR(180) NOT NULL,
+    language VARCHAR(2) NOT NULL,
+    year INT NOT NULL,
+    genre INT NOT NULL,
+    annotation TEXT NOT NULL,
+    pages BIGINT NOT NULL,
+    rating SMALLINT NOT NULL,
+    is_new BOOLEAN NOT NULL,
+    url_image TEXT NOT NULL,
+    price NUMERIC NOT NULL,
+    amount BIGINT NOT NULL
+);
+
+CREATE TABLE employees(
+    id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    login TEXT NOT NULL,
+    password TEXT NOT NULL
+);
+
+CREATE TABLE customers(
+    id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    login TEXT NOT NULL,
+    password TEXT NOT NULL
+);
