@@ -6,14 +6,15 @@ import jakarta.persistence.Id;
 import jakarta.persistence.Table;
 import lombok.Data;
 
-//@Data
-//@Table
-//@Entity
-public class User {
-//    @Id
-//    @GeneratedValue
-//    private Long id;
-//
-//    private String login;
-//    private String password;
+@Data
+@Table(name = "profiles")
+@Entity
+public class Profile {
+    @Id
+    @GeneratedValue
+    private Long id;
+
+    private String login;
+    private String password;
+    private UserRole role;
 }

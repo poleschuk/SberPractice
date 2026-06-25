@@ -14,14 +14,9 @@ CREATE TABLE books(
     amount BIGINT NOT NULL
 );
 
-CREATE TABLE employees(
+CREATE TABLE profiles(
     id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
     login TEXT NOT NULL,
-    password TEXT NOT NULL
-);
-
-CREATE TABLE customers(
-    id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
-    login TEXT NOT NULL,
-    password TEXT NOT NULL
+    password TEXT NOT NULL,
+    role TEXT NOT NULL
 );

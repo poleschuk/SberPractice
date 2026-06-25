@@ -1,13 +1,5 @@
 package com.poleschuk.bookstore.model;
 
-import jakarta.persistence.*;
-import lombok.Data;
-
-import com.poleschuk.bookstore.model.User;
-import com.poleschuk.bookstore.model.Book;
-
-import java.util.List;
-
 //@Data
 //@Table(name = )
 //@Entity
