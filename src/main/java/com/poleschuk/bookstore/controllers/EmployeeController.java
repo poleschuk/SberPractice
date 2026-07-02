@@ -1,14 +1,7 @@
-package com.poleschuk.bookstore.controller;
+package com.poleschuk.bookstore.controllers;
 
-import com.poleschuk.bookstore.dto.BookDto;
-import com.poleschuk.bookstore.dto.OrderDto;
-import com.poleschuk.bookstore.model.Book;
-import com.poleschuk.bookstore.services.EmployeeService;
 import lombok.RequiredArgsConstructor;
-import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
-
-import java.util.List;
 
 @RestController
 @RequestMapping("/rest-api/employee")

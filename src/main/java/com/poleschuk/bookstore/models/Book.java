@@ -1,9 +1,7 @@
-package com.poleschuk.bookstore.model;
+package com.poleschuk.bookstore.models;
 
 import jakarta.persistence.*;
 import lombok.Data;
-
-import java.awt.*;
 
 @Data
 @Table(name = "books")

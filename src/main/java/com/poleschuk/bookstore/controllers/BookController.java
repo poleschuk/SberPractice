@@ -1,8 +1,7 @@
-package com.poleschuk.bookstore.controller;
+package com.poleschuk.bookstore.controllers;
 
 
-import com.poleschuk.bookstore.model.Book;
-import com.poleschuk.bookstore.repositories.BooksRepo;
+import com.poleschuk.bookstore.models.Book;
 import com.poleschuk.bookstore.services.BookService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.*;
@@ -13,6 +12,7 @@ import java.util.Optional;
 @RestController
 @RequestMapping("/rest-api/books")
 @RequiredArgsConstructor
+@CrossOrigin(origins = "http://localhost:5173", allowCredentials = "true")
 public class BookController {
     private final BookService service;
 

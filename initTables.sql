@@ -20,3 +20,15 @@ CREATE TABLE profiles(
     password TEXT NOT NULL,
     role TEXT NOT NULL
 );
+
+CREATE TABLE carts(
+    id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    profile_id BIGINT REFERENCES profiles(id),
+    books_id BIGINT REFERENCES books(id)
+)
+
+CREATE TABLE orders(
+    id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    profile_id BIGINT REFERENCES profiles(id),
+    books_id BIGINT REFERENCES books(id)
+)

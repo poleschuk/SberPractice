@@ -1,7 +1,5 @@
-package com.poleschuk.bookstore.mapper;
+package com.poleschuk.bookstore.mappers;
 
-import com.poleschuk.bookstore.dto.BookDto;
-import com.poleschuk.bookstore.model.Book;
 import org.springframework.stereotype.Component;
 
 @Component

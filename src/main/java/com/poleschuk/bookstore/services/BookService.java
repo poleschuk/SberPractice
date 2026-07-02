@@ -1,11 +1,8 @@
 package com.poleschuk.bookstore.services;
 
-import com.poleschuk.bookstore.dto.BookDto;
-import com.poleschuk.bookstore.model.Book;
+import com.poleschuk.bookstore.models.Book;
 import com.poleschuk.bookstore.repositories.BooksRepo;
 import lombok.RequiredArgsConstructor;
-import org.apache.coyote.Response;
-import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
