@@ -1,33 +1,48 @@
-INSERT INTO books (
-    name, author, language, year, genre, annotation, pages, rating, is_new, url_image, price, amount
-) VALUES
-      (
-          'The Great Gatsby', 'F. Scott Fitzgerald', 'en', 1925, 1,
-          'A story of the mysterious millionaire Jay Gatsby and his obsession with Daisy Buchanan.',
-          180, 5, false, 'https://example.com', 15.99, 120
-      ),
-      (
-          'One Hundred Years of Solitude', 'Gabriel García Márquez', 'es', 1967, 1,
-          'The multi-generational story of the Buendía family, whose patriarch founds the town of Macondo.',
-          417, 5, false, 'https://example.com', 22.50, 85
-      ),
-      (
-          'Neuromancer', 'William Gibson', 'en', 1984, 2,
-          'A matrix-hacking washed-up computer hacker is hired for one last ultimate job.',
-          271, 4, false, 'https://example.com', 12.95, 40
-      ),
-      (
-          'The Silent Patient', 'Alex Michaelides', 'en', 2019, 3,
-          'A shocking psychological thriller about a woman’s act of violence against her husband.',
-          336, 4, false, 'https://example.com', 14.00, 210
-      ),
-      (
-          'Atomic Habits', 'James Clear', 'en', 2018, 4,
-          'An easy and proven way to build good habits and break bad ones.',
-          320, 5, true, 'https://example.com', 18.20, 350
-      ),
-      (
-          'Crime and Punishment', 'Fyodor Dostoevsky', 'ru', 1866, 1,
-          'The mental anguish and moral dilemmas of Rodion Raskolnikov, an impoverished ex-student.',
-          545, 5, false, 'https://example.com', 10.50, 65
-      );
+INSERT INTO profiles (login, password, role) VALUES
+    ('john_doe', '$2a$10$8.KclWgzKbe.oNoU.E1y1u2FfD41t.7vR6w1vRz2vM6S9K7s8H1/i', 'CUSTOMER'),
+    ('jane_smith', '$2a$10$8.KclWgzKbe.oNoU.E1y1u2FfD41t.7vR6w1vRz2vM6S9K7s8H1/i', 'CUSTOMER'),
+    ('staff_alice', '$2a$10$8.KclWgzKbe.oNoU.E1y1u2FfD41t.7vR6w1vRz2vM6S9K7s8H1/i', 'EMPLOYEE'),
+    ('admin_bob', '$2a$10$8.KclWgzKbe.oNoU.E1y1u2FfD41t.7vR6w1vRz2vM6S9K7s8H1/i', 'ADMIN');
+
+
+INSERT INTO carts (profile_id) VALUES
+                                   (1),
+                                   (2);
+
+
+INSERT INTO books (name, author, language, year_of_publishing, genre, annotation, number_of_pages, rating, is_new, book_image_url, price, quantity_in_stock) VALUES
+     (
+         'The Great Gatsby', 'F. Scott Fitzgerald', 'EN', '1925', 'Classic Fiction',
+         'A portrait of the Jazz Age in all its decadence and excess.',
+         180, 5, false, 'https://example.com/images/gatsby.jpg', 12.99, 50
+     ),
+     (
+         'To Kill a Mockingbird', 'Harper Lee', 'EN', '1960', 'Classic Fiction',
+         'A gripping, heart-wrenching, and wholly remarkable tale of coming-of-age in a South poisoned by virulent prejudice.',
+         281, 5, false, 'https://example.com/images/mockingbird.jpg', 14.99, 45
+     ),
+     (
+         'Project Hail Mary', 'Andy Weir', 'EN', '2021', 'Sci-Fi',
+         'A lone astronaut must save the earth from an extinction-level event.',
+         476, 5, true, 'https://example.com/images/hail-mary.jpg', 18.50, 30
+     ),
+     (
+         'The Hobbit', 'J.R.R. Tolkien', 'EN', '1937', 'Fantasy',
+         'Bilbo Baggins is a hobbit who enjoys a comfortable, unambitious life, rarely traveling any farther than his pantry.',
+         310, 5, false, 'https://example.com/images/hobbit.jpg', 15.00, 25
+     );
+
+INSERT INTO carts_books_in_cart (cart_id, books_in_cart_id) VALUES
+                                                                (1, 1),
+                                                                (1, 3),
+                                                                (2, 4);
+
+
+INSERT INTO orders (profile_id, status) VALUES
+                                            (1, 'PROCESSING'),
+                                            (2, 'PAID');
+
+INSERT INTO orders_ordered_books (order_id, ordered_books_id) VALUES
+                                                                  (1, 2),
+                                                                  (2, 1),
+                                                                  (2, 4);
